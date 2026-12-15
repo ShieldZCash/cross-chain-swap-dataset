@@ -2,20 +2,29 @@
 
 An open, hand-verified dataset of **81 cross-chain swap apps**: every wallet, aggregator, front-end and instant exchange that swaps a coin on one chain for a coin on another, classified by **who holds your funds while the swap is in flight**, user KYC, the app's own fee, routing, native Bitcoin and Solana support. Every verified fee links to the official page it was read from.
 
-Maintained by [Shieldz](https://shieldz.cash). Current version: **v1.1.0, November 2026**. Sister dataset to the [Crypto Payment Gateways Dataset](https://github.com/ShieldZCash/crypto-payment-gateways-dataset).
+Maintained by [Shieldz](https://shieldz.cash). Current version: **v1.2.0, December 2026**. Sister dataset to the [Crypto Payment Gateways Dataset](https://github.com/ShieldZCash/crypto-payment-gateways-dataset).
 
-Write-up: [81 cross-chain swap apps compared: fees, custody and KYC (October 2026)](https://shieldz.cash/blog/81-cross-chain-swap-apps-compared)
+Write-up: [81 cross-chain swap apps compared: fees, custody and KYC (December 2026)](https://shieldz.cash/blog/81-cross-chain-swap-apps-compared-december-2026) (first edition: [October 2026](https://shieldz.cash/blog/81-cross-chain-swap-apps-compared))
 
 Live companion data: the [Shieldz Swap fee index](https://swap.shieldz.cash/fees) re-quotes popular cross-chain swaps on [Shieldz Swap](https://swap.shieldz.cash) and publishes every route and its all-in cost as JSON and CSV (CC BY 4.0), with its method.
 
-## Key findings (n=81 active apps, 10 October 2026)
+## Key findings (n=81 active apps, re-checked 15 December 2026)
 
-- **70% state no fee you can check in advance.** Only 24 of 81 state a fixed fee on a current official page. 15 claim "no fee of their own", which means the whole cost is set by the route or partner (often including a commission paid back to the app); these are recorded as `route-only`, not 0%, and are excluded from fee statistics.
-- **Wallets are the most expensive place to swap:** median verified fee **0.875%**, against **0.25%** for aggregators.
+- **72% state no fee you can check in advance.** Only 23 of 81 state a fixed fee on a current official page. 16 claim "no fee of their own", which means the whole cost is set by the route or partner (often including a commission paid back to the app); these are recorded as `route-only`, not 0%, and are excluded from fee statistics.
+- **Wallets are the most expensive place to swap:** median verified fee **0.94%** (0.875% until November), against **0.25%** for aggregators.
 - **The protocol underneath costs almost nothing** (NEAR Intents 0.0001%, deBridge 0.04%, Relay 0.06% on major pairs); the app sets the price. Five apps with a stated fee on the same NEAR Intents route charge from 0.15% to 1.5%.
 - **30% are custodial during the swap** (24 of 81), 15% hybrid. **14 of 35 wallets** hand at least some cross-chain swaps to a custodial exchange.
 - **30 of 81 can hold a flagged swap for KYC**, including all 15 instant exchanges.
 - **11 apps and protocols are no longer working**, including Ctrl Wallet (shut down 19 August 2026) and Hop Protocol, whose domain now serves a gambling site.
+
+## What changed in v1.2.0 (December 2026 re-check)
+
+All 88 apps and 32 protocols were fetched again on 15 Dec 2026 (plain HTTP, then a real browser for pages that need JavaScript). Pages behind a bot check were not worked around: those rows keep their previous `checked` date. 92 of the 109 active entries were confirmed.
+
+- **Guarda**: its fee article (partners ~0.5%, built into the rate) now returns 404, and current pages say only that exchange platforms set their own fee. Moved from `stated` 0.5% (verified) to `route-only`. Verified fees 24 -> 23, route-only 15 -> 16, median verified wallet fee 0.875% -> 0.9375%.
+- All other fees re-read this month still match. Not re-read (bot check or unreachable from our network; November values kept): Base App, Changelly, Magic Eden Wallet, Matcha, and the liveness of Alfacash, Changee, ChangeNOW (FAQ loaded), Exolix, Godex, Houdini Swap, imToken, LetsExchange, PancakeSwap, SwapSpace, Zengo, Owlto, Teleswap.
+- **Base App**: base.app now redirects to wallet.coinbase.com (Coinbase Wallet). URLs updated for **MetaMask** (metamask.com), **THORSwap** (thorswap.finance) and **Bitcoin.com Wallet** (bitcoin.com/wallet). **Synapse** redirects to hypercall.xyz/synapse.
+- Cited docs pages for **Rubic** and **OpenOcean** return 404 (no published fee either way); **XY Finance**'s fee post has returned a Cloudflare 522 for two months.
 
 ## What changed in v1.1.0 (November 2026 re-check)
 

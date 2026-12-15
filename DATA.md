@@ -1,8 +1,8 @@
 # Cross-Chain Swaps 2026: full table
 
-81 active apps (7 inactive, 0 unchecked), v1.1.0, updated 2026-11-18. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution: [Shieldz](https://shieldz.cash).
+81 active apps (7 inactive, 0 unchecked), v1.2.0, updated 2026-12-15. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution: [Shieldz](https://shieldz.cash).
 
-Of the active apps, **56% are non-custodial**, 30% custodial and 12 hybrid. Verified so far (fee and coverage confirmed on an official page): 24 of 88. `?` means no rate was found, `not certain` means the app claims no fee of its own so the cost is set by the route, and an asterisk marks an unverified figure.
+Of the active apps, **56% are non-custodial**, 30% custodial and 12 hybrid. Verified so far (fee and coverage confirmed on an official page): 23 of 88. `?` means no rate was found, `not certain` means the app claims no fee of its own so the cost is set by the route, and an asterisk marks an unverified figure.
 
 ## aggregator (21)
 
@@ -37,7 +37,7 @@ Of the active apps, **56% are non-custodial**, 30% custodial and 12 hybrid. Veri
 | [ASGARDEX](https://www.asgardex.com) | non-custodial | none | 0.3% | yes | ? | ? | THORChain, Maya, Chainflip and NEAR Intents | Open-source desktop wallet for THORChain |
 | [CacaoSwap](https://cacaoswap.app) | non-custodial | none | ? | yes | ? | ? | Maya Protocol | Maya Protocol front-end |
 | [ShapeShift](https://app.shapeshift.com) | non-custodial | none | ? | yes | yes | ? | THORChain, Chainflip, relayers and DEXes | DAO-run multi-chain swap app |
-| [THORSwap](https://app.thorswap.finance) | non-custodial | none | 0.5% | yes | ? | ? | THORChain, Maya, Chainflip, aggregators | Largest THORChain front-end |
+| [THORSwap](https://thorswap.finance) | non-custodial | none | 0.5% | yes | ? | ? | THORChain, Maya, Chainflip, aggregators | Largest THORChain front-end |
 | [THORWallet](https://www.thorwallet.org) | non-custodial | none | 1.25% | yes | ? | ? | THORChain and Maya | Mobile wallet and DEX on THORChain |
 | [Vultisig](https://vultisig.com) | non-custodial | none | 0.5% | yes | yes | ? | THORChain, Maya, LI.FI | Seedless MPC vault wallet with native swaps |
 
@@ -50,7 +50,7 @@ Of the active apps, **56% are non-custodial**, 30% custodial and 12 hybrid. Veri
 | [Base App](https://base.app) | non-custodial | none | 1.0% | no | yes | 8 | DEX aggregators and Socket (Bungee) for bridging | Coinbase self-custody wallet, formerly Coinbase Wallet |
 | [Binance Wallet](https://www.binance.com/en/web3wallet) | non-custodial | none | ? | ? | ? | ? | Binance Bridge and third-party bridge providers | Binance self-custody (MPC) wallet inside the Binance app |
 | [BitBox](https://bitbox.swiss) | non-custodial | none | 1.5% | yes | ? | ? | SwapKit (NEAR Intents) | Swiss hardware wallet; swaps confirmed on the device (BitBoxApp 05.2026) |
-| [Bitcoin.com Wallet](https://wallet.bitcoin.com) | hybrid | risk-based | 2.0% | yes | ? | ? | Verse DEX, SideShift, ChangeNOW, FixedFloat and others (14 providers) | Self-custody wallet from Bitcoin.com |
+| [Bitcoin.com Wallet](https://www.bitcoin.com/wallet/) | hybrid | risk-based | 2.0% | yes | ? | ? | Verse DEX, SideShift, ChangeNOW, FixedFloat and others (14 providers) | Self-custody wallet from Bitcoin.com |
 | [Bitget Wallet](https://web3.bitget.com) | non-custodial | none | ? | ? | yes | ? | Bridges and aggregators | Formerly BitKeep; cross-chain swaps |
 | [Brave Wallet](https://brave.com/wallet/) | non-custodial | none | not certain | yes | yes | ? | LI.FI, NEAR Intents (since v1.88) | Browser-native wallet; NEAR Intents adds BTC, ZEC, Cardano |
 | [Cake Wallet](https://cakewallet.com) | hybrid | risk-based | ? | yes | ? | ? | ChangeNOW, Exolix, Trocador, SideShift, SwapTrade, LetsExchange, SimpleSwap, StealthEX, XOSwap; Chainflip, NEAR Intents, Jupiter, Swaps.xyz | Monero and Bitcoin wallet; Tor-only swaps; shielded ZEC via NEAR Intents |
@@ -59,13 +59,13 @@ Of the active apps, **56% are non-custodial**, 30% custodial and 12 hybrid. Veri
 | [Edge Wallet](https://edge.app) | non-custodial | none | ? | yes | ? | ? | THORChain, Maya, Rango, LI.FI, SwapKit, 0x | Long-running self-custody wallet with THORChain streaming swaps |
 | [Exodus](https://www.exodus.com) | hybrid | none | 0.5%\* | yes | yes | ? | Third-party exchange providers and XO Swap (DEXes, bridges, market makers) | Desktop and mobile wallet with in-app exchange |
 | [Gem Wallet](https://gemwallet.com) | non-custodial | none | ? | yes | yes | ? | 20+ providers incl. THORChain, Chainflip, Relay, Mayan, Uniswap, Jupiter, OKX DEX | Open-source wallet aggregating native cross-chain swaps |
-| [Guarda](https://guarda.com) | custodial | risk-based | 0.5% | yes | yes | 70 | Instant-exchange partners | Multi-chain wallet with exchange partners |
+| [Guarda](https://guarda.com) | custodial | risk-based | not certain | yes | yes | 70 | Instant-exchange partners | Multi-chain wallet with exchange partners |
 | [imToken](https://token.im) | hybrid | none | ? | ? | ? | ? | Bridgers (SWFT), Tokenlon, cBridge, Router | Long-running Ethereum and Tron wallet |
 | [KeepKey](https://keepkey.com) | non-custodial | none | ? | yes | ? | ? | THORChain, Maya, Relay, 0x, Chainflip, ShapeShift | Open-source hardware wallet with built-in swaps in KeepKey Desktop |
 | [Keplr](https://www.keplr.app) | non-custodial | none | ? | ? | ? | ? | Skip:Go, Squid | Cosmos-first wallet with EVM, Bitcoin and Starknet support |
 | [Ledger Wallet](https://shop.ledger.com/pages/ledger-wallet) | hybrid | none | ? | yes | yes | ? | 15+ providers: Uniswap, 1inch, OKX DEX, NEAR Intents, THORChain (via SwapKit), Velora, Exodus, Changelly | Formerly Ledger Live; hardware-wallet swaps through partners |
 | [Magic Eden Wallet](https://wallet.magiceden.io) | hybrid | none | 2.0% | yes | yes | ? | XO Swap (Exodus) | NFT marketplace wallet; the highest published cross-chain fee in this list |
-| [MetaMask](https://metamask.io) | non-custodial | none | 0.875% | ? | yes | ? | Bridge aggregation (several providers) | Built-in swaps and bridge; 0.875% fee |
+| [MetaMask](https://metamask.com) | non-custodial | none | 0.875% | ? | yes | ? | Bridge aggregation (several providers) | Built-in swaps and bridge; 0.875% fee |
 | [OKX Wallet](https://web3.okx.com/dex-swap) | non-custodial | none | 0.5%\* | ? | yes | 30 | OKX DEX cross-chain aggregator | OKX Web3 wallet and cross-chain DEX |
 | [Phantom](https://phantom.com) | non-custodial | none | 0.85% | ? | yes | ? | LI.FI (bridges), 0x and Jupiter for the swap legs | Solana-first wallet with cross-chain swaps |
 | [Rabby Wallet](https://rabby.io) | non-custodial | none | ? | ? | ? | ? | Bridge aggregators | DeBank's wallet with built-in bridge |
